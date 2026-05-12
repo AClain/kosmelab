@@ -1,6 +1,6 @@
 # KosmeLab
 
-Interactive playground for exploring CSS display properties, starting with Flexbox visualizations.
+Interactive playground for exploring CSS properties.
 
 ## Tech Stack
 
@@ -20,7 +20,6 @@ Interactive playground for exploring CSS display properties, starting with Flexb
 | `npm run preview`   | Preview production build locally         |
 | `npm run lint:fix`  | Auto-fix ESLint issues                   |
 | `npm run format`    | Format code with Prettier                |
-| `npm run typecheck` | Run TypeScript type checking             |
 | `npm run clean`     | Clean build cache and artifacts          |
 
 ## Project Structure
